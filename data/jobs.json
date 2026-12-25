@@ -1,6 +1,17 @@
 [
   {
     "company": "Workday",
+    "title": "Principal Forward Deployed Engineer (Software Development)",
+    "location": "Ireland",
+    "country": "IE",
+    "salary": "EUR 104,000–156,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-15T00:24:31Z",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/WsfyIG/jobs/principal-forward-deployed-engineer-software-development_ie_rr4pjw3z"
+  },
+  {
+    "company": "Workday",
     "title": "Senior Software Engineer (Workday Orchestrate AI Engineering)",
     "location": "Ireland",
     "country": "IE",
@@ -20,17 +31,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-15T00:24:29Z",
     "apply_url": "https://www.welcometothejungle.com/en/companies/WsfyIG/jobs/senior-software-development-engineer_ie_7xffop4g"
-  },
-  {
-    "company": "Workday",
-    "title": "Software Development Engineer",
-    "location": "Ireland",
-    "country": "IE",
-    "salary": "EUR 72,000–108,000/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-15T00:24:29Z",
-    "apply_url": "https://www.welcometothejungle.com/en/companies/WsfyIG/jobs/software-development-engineer_ie_zojphmh3"
   },
   {
     "company": "Workday",
@@ -97,6 +97,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-10-15T09:42:00Z",
     "apply_url": "https://vacatures.dpgmedia.nl/o/product-owner-10/c/new"
+  },
+  {
+    "company": "Fidamy",
+    "title": "Senior Software Engineer",
+    "location": "Amsterdam",
+    "country": "NL",
+    "salary": "EUR 60,000–80,000/year",
+    "visa_status": "stated_yes",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-09-14T15:19:32Z",
+    "apply_url": "https://jobs.ashbyhq.com/fidamy/6d176022-56e0-4cdd-819e-ea31909ea290/application"
   },
   {
     "company": "Dyflexis",
@@ -187,6 +198,17 @@
     "apply_url": "https://wk.wd3.myworkdayjobs.com/external/job/NLD---Alphen-Aan-Den-Rijn/Project-Manager-Product-Operations_R0061468"
   },
   {
+    "company": "Mollie",
+    "title": "Product Delivery Manager II - In Person Payments",
+    "location": "Amsterdam",
+    "country": "NL",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-11T16:36:59Z",
+    "apply_url": "https://jobs.ashbyhq.com/mollie/42a2e220-2f7d-48d9-ac38-31ab269d63c9/application"
+  },
+  {
     "company": "Primark",
     "title": "Digital Product Owner – Mobile App",
     "location": "Dublin, ie",
@@ -264,6 +286,17 @@
     "apply_url": "https://apply.workable.com/j/0C961B10D4"
   },
   {
+    "company": "MongoDB",
+    "title": "Software Engineer (Database Integration and Observability)",
+    "location": "Ireland",
+    "country": "IE",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-09T00:13:20Z",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/O56YEK/jobs/software-engineer-database-integration-and-observability_ie_2k4lzhpn"
+  },
+  {
     "company": "lemonade",
     "title": "Senior Product Manager, Pricing Intelligence",
     "location": "EU",
@@ -273,17 +306,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-08T08:03:55Z",
     "apply_url": "https://jobs.ashbyhq.com/Lemonade/a1542105-fe1f-4303-9ef9-4800079b58bb/application?embed=js"
-  },
-  {
-    "company": "MongoDB",
-    "title": "Software Engineer (Billing Platform)",
-    "location": "Ireland",
-    "country": "IE",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-06T00:15:42Z",
-    "apply_url": "https://www.welcometothejungle.com/en/companies/O56YEK/jobs/software-engineer-billing-platform_ie_44o7p74w"
   },
   {
     "company": "MongoDB",
@@ -396,6 +418,17 @@
     "apply_url": "https://multiversecomputing.teamtailor.com/jobs/8789446-software-engineer-product"
   },
   {
+    "company": "BlockTech",
+    "title": "Software Engineer | Mid-Office | Python",
+    "location": "Amsterdam",
+    "country": "NL",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-11-24T08:11:40Z",
+    "apply_url": "https://jobs.ashbyhq.com/blocktech/d9735915-c89b-4ce6-8f11-db33d5376104/application"
+  },
+  {
     "company": "SkyNRG",
     "title": "Digital Product Internship",
     "location": "Amsterdam",
@@ -427,17 +460,6 @@
     "workplace_type": "remote",
     "posted_at": "2026-11-14T00:21:21Z",
     "apply_url": "https://jobs.ashbyhq.com/clickhouse/6d2d05da-c1f4-4ff6-9d02-a30306940857/application"
-  },
-  {
-    "company": "ClickHouse",
-    "title": "Senior Cloud Engineer - Product Metrics (EMEA Remote)",
-    "location": "The Netherlands; Denmark; Portugal; France; United Kingdom; Spain; Germany; Italy",
-    "country": "NL",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-11-13T21:19:22Z",
-    "apply_url": "https://jobs.ashbyhq.com/clickhouse/b2ac526a-4dd3-4a32-83cb-9bfe41189632/application"
   },
   {
     "company": "Goliath",
@@ -473,6 +495,17 @@
     "apply_url": "https://apply.workable.com/j/3C6CE27C17"
   },
   {
+    "company": "DataSnipper",
+    "title": "Staff Software Engineer - Alwin",
+    "location": "Amsterdam",
+    "country": "NL",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-11-05T20:13:04Z",
+    "apply_url": "https://jobs.ashbyhq.com/datasnipper/8452cec5-3394-419b-abe6-31fe9ccc3d2c/application"
+  },
+  {
     "company": "MongoDB",
     "title": "Senior Product Manager, Marketing AI",
     "location": "Dublin, Ireland",
@@ -503,7 +536,7 @@
     "visa_status": "registry_employer",
     "workplace_type": "unknown",
     "posted_at": "2026-11-03T11:52:31Z",
-    "apply_url": "https://jobs.ashbyhq.com/Lemonade/250f4be5-c5e0-4973-bc12-c9682d40ed8d/application?embed=js"
+    "apply_url": "https://jobs.ashbyhq.com/Lemonade/250f4be5-c5e0-4973-bc12-c9682d40ed8d/application"
   },
   {
     "company": "B&S International",
@@ -561,6 +594,17 @@
     "apply_url": "https://fortaegis.teamtailor.com/jobs/8626786-full-stack-software-engineer"
   },
   {
+    "company": "ThreatDown",
+    "title": "Principal Software Engineer (MacOS) - Remote EU",
+    "location": "Ireland",
+    "country": "IE",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-10-27T15:45:14Z",
+    "apply_url": "https://ats.rippling.com/threatdown/jobs/39ddc66a-bfe8-4454-bf28-af3659fb8ff2"
+  },
+  {
     "company": "Context Labs",
     "title": "Senior Backend Engineer - Data Platforms",
     "location": "Amsterdam, Netherlands, Netherlands",
@@ -605,17 +649,6 @@
     "apply_url": "https://jobs.ashbyhq.com/Lemonade/e2a63789-0120-4986-ba56-82b7dd9b66b7/application"
   },
   {
-    "company": "Prosus",
-    "title": "Senior Backend Engineer, AI Platform (Toqan)",
-    "location": "Amsterdam",
-    "country": "NL",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-10-21T10:45:47Z",
-    "apply_url": "https://jobs.ashbyhq.com/prosus/02f58ae4-d6d9-45b8-9561-56177c6ed39e/application"
-  },
-  {
     "company": "IMCD Group",
     "title": "Product Owner - Salesforce Platform",
     "location": "NL",
@@ -647,17 +680,6 @@
     "workplace_type": "onsite",
     "posted_at": "2026-09-03T14:13:46Z",
     "apply_url": "https://jobs.smartrecruiters.com/BSInternational/744000147268579-product-data-specialist?oga=true"
-  },
-  {
-    "company": "WeTravel",
-    "title": "Senior Software Engineer, Developer Experience (Platform Team)",
-    "location": "Amsterdam",
-    "country": "NL",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-08-18T07:20:54Z",
-    "apply_url": "https://jobs.ashbyhq.com/wetravel/da929e4f-e4ab-411a-bb83-5d7cf45748db/application"
   },
   {
     "company": "Surfly",
@@ -735,17 +757,6 @@
     "workplace_type": "unknown",
     "posted_at": "2025-12-06T00:04:38Z",
     "apply_url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D86441&defaults%5BsignUpActive%5D=true&defaults%5Bwaas_company%5D=30966"
-  },
-  {
-    "company": "Arista Networks",
-    "title": "Software Engineer Cloud EOS Team (Poland/Romania/Hungary/Greece)",
-    "location": "Remote, ie",
-    "country": "IE",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2025-03-27T00:00:00Z",
-    "apply_url": "https://jobs.smartrecruiters.com/aristanetworks/744000050199285"
   },
   {
     "company": "Lanubia Consulting",
