@@ -440,17 +440,6 @@
     "apply_url": "https://europa.eu/eures/portal/jv-se/jv-details/SlY6ZDA5NTUxZjA5YjVhNDhjZGIxNTNjOTQ2YzM1MTA3MGIgMTg?lang=en"
   },
   {
-    "company": "MongoDB",
-    "title": "Director, Product Management",
-    "location": "Cork, Ireland; Dublin, Ireland; Ireland",
-    "country": "IE",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-18T15:26:02Z",
-    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8495000"
-  },
-  {
     "company": "MATCHWORNSHIRT B.V.",
     "title": "Product Engineer (Full-stack)",
     "location": "Amsterdam, Noord-Holland, Netherlands",
@@ -572,17 +561,6 @@
     "apply_url": "https://jobs.ashbyhq.com/mollie/42a2e220-2f7d-48d9-ac38-31ab269d63c9/application"
   },
   {
-    "company": "Learnosity",
-    "title": "Senior Product Manager (Build)",
-    "location": "Ireland",
-    "country": "IE",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-11T00:12:02Z",
-    "apply_url": "https://www.welcometothejungle.com/en/companies/2bKFgR/jobs/senior-product-manager-build_ie_dkl32faj"
-  },
-  {
     "company": "Scaler",
     "title": "Data & Insights Intern (AMS)",
     "location": "Amsterdam (Hybrid)",
@@ -614,6 +592,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-09T08:19:49Z",
     "apply_url": "https://apply.workable.com/j/0C961B10D4"
+  },
+  {
+    "company": "MongoDB",
+    "title": "Senior Tax Analyst",
+    "location": "Cork, Ireland; Dublin, Ireland",
+    "country": "IE",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-08T16:44:53Z",
+    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8443961"
   },
   {
     "company": "Mollie",
@@ -669,6 +658,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-02T00:00:00Z",
     "apply_url": "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Amsterdam/Product-Owner_R00371884"
+  },
+  {
+    "company": "Scopely",
+    "title": "MBA Product Leadership Rotational Program (2026-2027 Grads)",
+    "location": "Barcelona, Spain",
+    "country": "ES",
+    "salary": null,
+    "visa_status": "stated_yes",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-01T18:27:22Z",
+    "apply_url": "https://careers.scopely.com/us/en/job/5454516008"
   },
   {
     "company": "Multiverse Computing",
@@ -790,17 +790,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-11-05T13:33:18Z",
     "apply_url": "https://jobs.ashbyhq.com/Lemonade/501ec749-6957-4e5d-ba8a-8ba14abd4973/application"
-  },
-  {
-    "company": "Nebius",
-    "title": "Data Center Warehouse Specialist",
-    "location": "Amsterdam, Netherlands",
-    "country": "NL",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-11-03T13:57:26Z",
-    "apply_url": "https://careers.nebius.com/?gh_jid=5010282101"
   },
   {
     "company": "lemonade",
@@ -946,6 +935,17 @@
     "apply_url": "https://careers.nebius.com/?gh_jid=4971190101"
   },
   {
+    "company": "Nebius",
+    "title": "Senior Product Manager, Vertical Search",
+    "location": "Amsterdam, Netherlands",
+    "country": "NL",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-09-08T11:37:20Z",
+    "apply_url": "https://careers.nebius.com/?gh_jid=4970709101"
+  },
+  {
     "company": "Marsh",
     "title": "Oliver Wyman - Data & Analytics - Analyst / Senior Analyst - Amsterdam",
     "location": "Amsterdam - Strawinskylaan 381",
@@ -1045,6 +1045,28 @@
     "apply_url": "https://schubergphilis.com/careers/7643211003?greenhouse=1&gh_jid=7643211003"
   },
   {
+    "company": "Polarsteps",
+    "title": "Growth Data Scientist",
+    "location": "Amsterdam",
+    "country": "NL",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-04-03T10:56:09Z",
+    "apply_url": "https://jobs.ashbyhq.com/polarsteps/b31dfe4d-d4f1-45fa-8c86-61697142ffe9/application"
+  },
+  {
+    "company": "Fledge",
+    "title": "Staff BackEnd Engineer - Series A - HR Tech",
+    "location": "Barcelona, ESP",
+    "country": "ES",
+    "salary": null,
+    "visa_status": "stated_yes",
+    "workplace_type": "unknown",
+    "posted_at": "2026-01-21T14:59:42Z",
+    "apply_url": "https://jobs.gem.com/fledge/am9icG9zdDrw45iAIsfEhQEG3lBdp5Xl"
+  },
+  {
     "company": "Marsh",
     "title": "Oliver Wyman - Data & Analytics - (Senior) Analyst - Amsterdam",
     "location": "Amsterdam - Strawinskylaan 381",
@@ -1131,6 +1153,17 @@
     "workplace_type": "unknown",
     "posted_at": null,
     "apply_url": "https://careers.ey.com/ey/job/Dublin-2-FS-Technology-Consulting-AI-and-Data-Data-Engineer-Senior-Consultant-Dublin/1414750133/"
+  },
+  {
+    "company": "EY Global Services",
+    "title": "FS Technology Consulting - AI and Data - Forward Deployed AI Engineer - Manager - Dublin",
+    "location": "Dublin 2, IE",
+    "country": "IE",
+    "salary": null,
+    "visa_status": "stated_yes",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://careers.ey.com/ey/job/Dublin-2-FS-Technology-Consulting-AI-and-Data-Forward-Deployed-AI-Engineer-Manager-Dublin/1414309133/"
   },
   {
     "company": "EY Global Services",
