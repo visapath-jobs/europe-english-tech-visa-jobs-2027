@@ -440,6 +440,17 @@
     "apply_url": "https://europa.eu/eures/portal/jv-se/jv-details/SlY6ZDA5NTUxZjA5YjVhNDhjZGIxNTNjOTQ2YzM1MTA3MGIgMTg?lang=en"
   },
   {
+    "company": "MongoDB",
+    "title": "Director, Product Management",
+    "location": "Cork, Ireland; Dublin, Ireland; Ireland",
+    "country": "IE",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-18T15:26:02Z",
+    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8495000"
+  },
+  {
     "company": "MATCHWORNSHIRT B.V.",
     "title": "Product Engineer (Full-stack)",
     "location": "Amsterdam, Noord-Holland, Netherlands",
@@ -592,17 +603,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-09T08:19:49Z",
     "apply_url": "https://apply.workable.com/j/0C961B10D4"
-  },
-  {
-    "company": "MongoDB",
-    "title": "Senior Tax Analyst",
-    "location": "Cork, Ireland; Dublin, Ireland",
-    "country": "IE",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-08T16:44:53Z",
-    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8443961"
   },
   {
     "company": "Mollie",
@@ -933,17 +933,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-09-08T17:09:38Z",
     "apply_url": "https://careers.nebius.com/?gh_jid=4971190101"
-  },
-  {
-    "company": "Nebius",
-    "title": "Senior Product Manager, Vertical Search",
-    "location": "Amsterdam, Netherlands",
-    "country": "NL",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-09-08T11:37:20Z",
-    "apply_url": "https://careers.nebius.com/?gh_jid=4970709101"
   },
   {
     "company": "Marsh",
