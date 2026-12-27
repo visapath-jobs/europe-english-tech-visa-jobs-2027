@@ -572,6 +572,17 @@
     "apply_url": "https://jobs.ashbyhq.com/mollie/42a2e220-2f7d-48d9-ac38-31ab269d63c9/application"
   },
   {
+    "company": "Learnosity",
+    "title": "Senior Product Manager (Build)",
+    "location": "Ireland",
+    "country": "IE",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-11T00:12:02Z",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/2bKFgR/jobs/senior-product-manager-build_ie_dkl32faj"
+  },
+  {
     "company": "Scaler",
     "title": "Data & Insights Intern (AMS)",
     "location": "Amsterdam (Hybrid)",
@@ -658,17 +669,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-02T00:00:00Z",
     "apply_url": "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Amsterdam/Product-Owner_R00371884"
-  },
-  {
-    "company": "Scopely",
-    "title": "MBA Product Leadership Rotational Program (2026-2027 Grads)",
-    "location": "Barcelona, Spain",
-    "country": "ES",
-    "salary": null,
-    "visa_status": "stated_yes",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-01T18:27:22Z",
-    "apply_url": "https://careers.scopely.com/us/en/job/5454516008"
   },
   {
     "company": "Multiverse Computing",
@@ -1045,17 +1045,6 @@
     "apply_url": "https://jobs.ashbyhq.com/polarsteps/b31dfe4d-d4f1-45fa-8c86-61697142ffe9/application"
   },
   {
-    "company": "Fledge",
-    "title": "Staff BackEnd Engineer - Series A - HR Tech",
-    "location": "Barcelona, ESP",
-    "country": "ES",
-    "salary": null,
-    "visa_status": "stated_yes",
-    "workplace_type": "unknown",
-    "posted_at": "2026-01-21T14:59:42Z",
-    "apply_url": "https://jobs.gem.com/fledge/am9icG9zdDrw45iAIsfEhQEG3lBdp5Xl"
-  },
-  {
     "company": "Marsh",
     "title": "Oliver Wyman - Data & Analytics - (Senior) Analyst - Amsterdam",
     "location": "Amsterdam - Strawinskylaan 381",
@@ -1153,6 +1142,17 @@
     "workplace_type": "unknown",
     "posted_at": null,
     "apply_url": "https://careers.ey.com/ey/job/Dublin-2-FS-Technology-Consulting-AI-and-Data-Forward-Deployed-AI-Engineer-Manager-Dublin/1414309133/"
+  },
+  {
+    "company": "EY Global Services",
+    "title": "FS Technology Consulting - Modern Engineering - Software Engineer - Senior Consultant - Dublin",
+    "location": "Dublin 2, IE",
+    "country": "IE",
+    "salary": null,
+    "visa_status": "stated_yes",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://careers.ey.com/ey/job/Dublin-2-FS-Technology-Consulting-Modern-Engineering-Software-Engineer-Senior-Consultant-Dublin/1443665033/"
   },
   {
     "company": "Creative Clicks B.V.",
