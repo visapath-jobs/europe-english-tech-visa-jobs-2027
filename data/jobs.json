@@ -67,14 +67,14 @@
   },
   {
     "company": "Workday",
-    "title": "Senior Technical Product Manager (Core Data Platform)",
+    "title": "Site Reliability Engineer (Data Platform)",
     "location": "Ireland",
     "country": "IE",
-    "salary": "EUR 86,400–129,600/year",
+    "salary": "EUR 70,200–105,400/year",
     "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-15T00:24:25Z",
-    "apply_url": "https://www.welcometothejungle.com/en/companies/WsfyIG/jobs/senior-technical-product-manager-core-data-platform_ie_r3yp2gid"
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-15T00:24:28Z",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/WsfyIG/jobs/data-platform-engineer-cybersecurity_ie_3tguj3fm"
   },
   {
     "company": "Clera",
@@ -341,17 +341,6 @@
     "apply_url": "https://careers.zandersgroup.com/jobs/8932993-senior-product-engineer"
   },
   {
-    "company": "Arista Networks",
-    "title": "Software Engineer Graduate 2026/2027",
-    "location": "Dublin, County Dublin, ie",
-    "country": "IE",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-22T00:00:00Z",
-    "apply_url": "https://jobs.smartrecruiters.com/aristanetworks/744000168502639"
-  },
-  {
     "company": "Ministry Brands",
     "title": "Product Manager - AI",
     "location": "Galway, Ireland",
@@ -462,6 +451,17 @@
     "apply_url": "https://europa.eu/eures/portal/jv-se/jv-details/SlY6ZDA5NTUxZjA5YjVhNDhjZGIxNTNjOTQ2YzM1MTA3MGIgMTg?lang=en"
   },
   {
+    "company": "MongoDB",
+    "title": "Director, Product Management",
+    "location": "Cork, Ireland; Dublin, Ireland; Ireland",
+    "country": "IE",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-18T15:26:02Z",
+    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8495000"
+  },
+  {
     "company": "MATCHWORNSHIRT B.V.",
     "title": "Product Engineer (Full-stack)",
     "location": "Amsterdam, Noord-Holland, Netherlands",
@@ -493,28 +493,6 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-12-18T00:00:00Z",
     "apply_url": "https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Data-Analyst-Intern_366375"
-  },
-  {
-    "company": "Amsterdam Data Collective",
-    "title": "Data & AI Engineer - Finance",
-    "location": "Amsterdam, Noord-Holland, Netherlands",
-    "country": "NL",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-17T09:58:50Z",
-    "apply_url": "https://careers.amsterdamdatacollective.com/o/data-ai-engineer-finance/c/new"
-  },
-  {
-    "company": "Arcadis",
-    "title": "Internship Wind Turbine Noise & SCADA Data Analysis",
-    "location": "Arnhem, Gelderland, Netherlands",
-    "country": "NL",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-17T00:00:00Z",
-    "apply_url": "https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/46592"
   },
   {
     "company": "Vesper",
@@ -647,17 +625,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-09T08:19:49Z",
     "apply_url": "https://apply.workable.com/j/0C961B10D4"
-  },
-  {
-    "company": "MongoDB",
-    "title": "Senior Tax Analyst",
-    "location": "Cork, Ireland; Dublin, Ireland",
-    "country": "IE",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-08T16:44:53Z",
-    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8443961"
   },
   {
     "company": "Mollie",
@@ -836,17 +803,6 @@
     "apply_url": "https://jobs.ashbyhq.com/Lemonade/501ec749-6957-4e5d-ba8a-8ba14abd4973/application"
   },
   {
-    "company": "Nebius",
-    "title": "Data Center Warehouse Specialist",
-    "location": "Amsterdam, Netherlands",
-    "country": "NL",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-11-03T13:57:26Z",
-    "apply_url": "https://careers.nebius.com/?gh_jid=5010282101"
-  },
-  {
     "company": "lemonade",
     "title": "Senior Backend Engineer, Growth Platform",
     "location": "EU",
@@ -878,17 +834,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-10-30T00:00:00Z",
     "apply_url": "https://careers.arm.com/job/lund/graduate-software-engineer-system-test-graphics/33099/102639183872"
-  },
-  {
-    "company": "SurePay",
-    "title": "Data Scientist",
-    "location": "Utrecht",
-    "country": "NL",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-10-29T13:57:18Z",
-    "apply_url": "https://job-boards.eu.greenhouse.io/surepay/jobs/5020739101"
   },
   {
     "company": "Turner & Townsend",
@@ -979,17 +924,6 @@
     "apply_url": "https://jobs.ashbyhq.com/prosus/02f58ae4-d6d9-45b8-9561-56177c6ed39e/application"
   },
   {
-    "company": "Eye Security",
-    "title": "Senior SOC Analyst",
-    "location": "Netherlands; Germany",
-    "country": "NL",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-10-19T08:41:49Z",
-    "apply_url": "https://jobs.ashbyhq.com/eye-security/8bebcae1-faf9-433a-a56c-c312dc770e29/application"
-  },
-  {
     "company": "Sendcloud",
     "title": "Medior Backend Engineer",
     "location": "Eindhoven, Netherlands",
@@ -1032,17 +966,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-09-08T17:09:38Z",
     "apply_url": "https://careers.nebius.com/?gh_jid=4971190101"
-  },
-  {
-    "company": "Nebius",
-    "title": "Senior Product Manager, Vertical Search",
-    "location": "Amsterdam, Netherlands",
-    "country": "NL",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-09-08T11:37:20Z",
-    "apply_url": "https://careers.nebius.com/?gh_jid=4970709101"
   },
   {
     "company": "Marsh",
@@ -1133,6 +1056,28 @@
     "apply_url": "https://schubergphilis.com/careers/7643211003?greenhouse=1&gh_jid=7643211003"
   },
   {
+    "company": "Polarsteps",
+    "title": "Growth Data Scientist",
+    "location": "Amsterdam",
+    "country": "NL",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-04-03T10:56:09Z",
+    "apply_url": "https://jobs.ashbyhq.com/polarsteps/b31dfe4d-d4f1-45fa-8c86-61697142ffe9/application"
+  },
+  {
+    "company": "Fledge",
+    "title": "Staff BackEnd Engineer - Series A - HR Tech",
+    "location": "Barcelona, ESP",
+    "country": "ES",
+    "salary": null,
+    "visa_status": "stated_yes",
+    "workplace_type": "unknown",
+    "posted_at": "2026-01-21T14:59:42Z",
+    "apply_url": "https://jobs.gem.com/fledge/am9icG9zdDrw45iAIsfEhQEG3lBdp5Xl"
+  },
+  {
     "company": "Marsh",
     "title": "Oliver Wyman - Data & Analytics - (Senior) Analyst - Amsterdam",
     "location": "Amsterdam - Strawinskylaan 381",
@@ -1199,6 +1144,17 @@
     "apply_url": "https://job-boards.eu.greenhouse.io/wallapop/jobs/4214949101"
   },
   {
+    "company": "Lanubia Consulting",
+    "title": "Data Scientist",
+    "location": "Blaricum, Noord-Holland, Netherlands",
+    "country": "NL",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2022-04-02T00:00:00Z",
+    "apply_url": "https://lanubiaconsult.bamboohr.com/careers/35"
+  },
+  {
     "company": "Nerds & Company",
     "title": "Product Owner",
     "location": "Enschede, Overijssel, Netherlands",
@@ -1208,6 +1164,28 @@
     "workplace_type": "unknown",
     "posted_at": "2019-04-01T19:46:43Z",
     "apply_url": "https://werkenbijnerds.company/o/product-owner/c/new"
+  },
+  {
+    "company": "EY Global Services",
+    "title": "FS Technology Consulting - AI and Data - Data Engineer - Senior Consultant - Dublin",
+    "location": "Dublin 2, IE",
+    "country": "IE",
+    "salary": null,
+    "visa_status": "stated_yes",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://careers.ey.com/ey/job/Dublin-2-FS-Technology-Consulting-AI-and-Data-Data-Engineer-Senior-Consultant-Dublin/1414750133/"
+  },
+  {
+    "company": "EY Global Services",
+    "title": "FS Technology Consulting - AI and Data - Forward Deployed AI Engineer - Manager - Dublin",
+    "location": "Dublin 2, IE",
+    "country": "IE",
+    "salary": null,
+    "visa_status": "stated_yes",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://careers.ey.com/ey/job/Dublin-2-FS-Technology-Consulting-AI-and-Data-Forward-Deployed-AI-Engineer-Manager-Dublin/1414309133/"
   },
   {
     "company": "EY Global Services",
@@ -1230,17 +1208,6 @@
     "workplace_type": "unknown",
     "posted_at": null,
     "apply_url": "https://creativeclicks.recruitee.com/o/ai-product-owner/c/new"
-  },
-  {
-    "company": "Devleaps",
-    "title": "Senior Data Consultant",
-    "location": "Hoofddorp , Noord-Holland, Netherlands",
-    "country": "NL",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": null,
-    "apply_url": "https://devleaps.recruitee.com/o/senior-data-consultant/c/new"
   },
   {
     "company": "Fastned",
@@ -1296,6 +1263,17 @@
     "workplace_type": "unknown",
     "posted_at": null,
     "apply_url": "https://interrail.recruitee.com/o/product-design-lead/c/new"
+  },
+  {
+    "company": "LeydenJar Technologies",
+    "title": "Junior Electrolyte Scientist-Engineer",
+    "location": "Leiden, Zuid-Holland, Netherlands",
+    "country": "NL",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://leydenjar.recruitee.com/o/junior-electrolyte-scientist-engineer/c/new"
   },
   {
     "company": "LLEVERAGE",
