@@ -34,17 +34,6 @@
   },
   {
     "company": "Workday",
-    "title": "Principal Forward Deployed Engineer (Software Development)",
-    "location": "Ireland",
-    "country": "IE",
-    "salary": "EUR 104,000–156,000/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-15T00:24:31Z",
-    "apply_url": "https://www.welcometothejungle.com/en/companies/WsfyIG/jobs/principal-forward-deployed-engineer-software-development_ie_rr4pjw3z"
-  },
-  {
-    "company": "Workday",
     "title": "Senior Software Development Engineer",
     "location": "Ireland",
     "country": "IE",
@@ -75,6 +64,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-15T00:24:28Z",
     "apply_url": "https://www.welcometothejungle.com/en/companies/WsfyIG/jobs/data-platform-engineer-cybersecurity_ie_3tguj3fm"
+  },
+  {
+    "company": "Workday",
+    "title": "Senior Software Development Engineer (Distributed Systems)",
+    "location": "Ireland",
+    "country": "IE",
+    "salary": "EUR 96,000–144,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-15T00:24:25Z",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/WsfyIG/jobs/senior-software-development-engineer-distributed-systems_ie_p657azus"
   },
   {
     "company": "Clera",
@@ -130,17 +130,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-10-15T09:42:00Z",
     "apply_url": "https://vacatures.dpgmedia.nl/o/product-owner-10/c/new"
-  },
-  {
-    "company": "Fidamy",
-    "title": "Senior Software Engineer",
-    "location": "Amsterdam",
-    "country": "NL",
-    "salary": "EUR 60,000–80,000/year",
-    "visa_status": "stated_yes",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-09-14T15:19:32Z",
-    "apply_url": "https://jobs.ashbyhq.com/fidamy/6d176022-56e0-4cdd-819e-ea31909ea290/application"
   },
   {
     "company": "Dyflexis",
@@ -341,6 +330,17 @@
     "apply_url": "https://careers.zandersgroup.com/jobs/8932993-senior-product-engineer"
   },
   {
+    "company": "Arista Networks",
+    "title": "Software Engineer Graduate 2026/2027",
+    "location": "Dublin, County Dublin, ie",
+    "country": "IE",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-22T00:00:00Z",
+    "apply_url": "https://jobs.smartrecruiters.com/aristanetworks/744000168502639"
+  },
+  {
     "company": "Ministry Brands",
     "title": "Product Manager - AI",
     "location": "Galway, Ireland",
@@ -372,17 +372,6 @@
     "workplace_type": "onsite",
     "posted_at": "2026-12-21T18:23:38Z",
     "apply_url": "https://jobs.smartrecruiters.com/Primark/744000168293119-product-technologist?oga=true"
-  },
-  {
-    "company": "Microsoft",
-    "title": "Data Center Critical Environment Technician Manager",
-    "location": "Middenmeer, NH, NL",
-    "country": "NL",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "onsite",
-    "posted_at": "2026-12-21T11:43:52Z",
-    "apply_url": "https://microsoft.eightfold.ai/careers/job/1970393557140016"
   },
   {
     "company": "Vattenfall",
@@ -418,17 +407,6 @@
     "apply_url": "https://careers.verisure.com/global/en/job/r2026120502"
   },
   {
-    "company": "Thermo Fisher Scientific",
-    "title": "Software Engineer – AI Productization, HE-TEM Manufacturing",
-    "location": "Eindhoven, Netherlands",
-    "country": "NL",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "onsite",
-    "posted_at": "2026-12-19T00:00:00Z",
-    "apply_url": "https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/Eindhoven-Netherlands/Software-Engineer---AI-Productization--HE-TEM-Manufacturing_R-01375616"
-  },
-  {
     "company": "Wolters Kluwer",
     "title": "Senior Product Software Engineer - DevSecOps & Platform Automation",
     "location": "NLD - Alphen Aan Den Rijn",
@@ -449,17 +427,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-18T15:30:01Z",
     "apply_url": "https://europa.eu/eures/portal/jv-se/jv-details/SlY6ZDA5NTUxZjA5YjVhNDhjZGIxNTNjOTQ2YzM1MTA3MGIgMTg?lang=en"
-  },
-  {
-    "company": "MongoDB",
-    "title": "Director, Product Management",
-    "location": "Cork, Ireland; Dublin, Ireland; Ireland",
-    "country": "IE",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-18T15:26:02Z",
-    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8495000"
   },
   {
     "company": "MATCHWORNSHIRT B.V.",
@@ -583,17 +550,6 @@
     "apply_url": "https://jobs.ashbyhq.com/mollie/42a2e220-2f7d-48d9-ac38-31ab269d63c9/application"
   },
   {
-    "company": "Learnosity",
-    "title": "Senior Product Manager (Build)",
-    "location": "Ireland",
-    "country": "IE",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-11T00:12:02Z",
-    "apply_url": "https://www.welcometothejungle.com/en/companies/2bKFgR/jobs/senior-product-manager-build_ie_dkl32faj"
-  },
-  {
     "company": "Scaler",
     "title": "Data & Insights Intern (AMS)",
     "location": "Amsterdam (Hybrid)",
@@ -625,6 +581,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-09T08:19:49Z",
     "apply_url": "https://apply.workable.com/j/0C961B10D4"
+  },
+  {
+    "company": "MongoDB",
+    "title": "Senior Tax Analyst",
+    "location": "Cork, Ireland; Dublin, Ireland",
+    "country": "IE",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-08T16:44:53Z",
+    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8443961"
   },
   {
     "company": "Mollie",
@@ -680,6 +647,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-02T00:00:00Z",
     "apply_url": "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Amsterdam/Product-Owner_R00371884"
+  },
+  {
+    "company": "Scopely",
+    "title": "MBA Product Leadership Rotational Program (2026-2027 Grads)",
+    "location": "Barcelona, Spain",
+    "country": "ES",
+    "salary": null,
+    "visa_status": "stated_yes",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-01T18:27:22Z",
+    "apply_url": "https://careers.scopely.com/us/en/job/5454516008"
   },
   {
     "company": "Multiverse Computing",
@@ -880,17 +858,6 @@
     "apply_url": "https://fortaegis.teamtailor.com/jobs/8626786-full-stack-software-engineer"
   },
   {
-    "company": "ThreatDown",
-    "title": "Principal Software Engineer (MacOS) - Remote EU",
-    "location": "Ireland",
-    "country": "IE",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-10-27T15:45:14Z",
-    "apply_url": "https://ats.rippling.com/threatdown/jobs/39ddc66a-bfe8-4454-bf28-af3659fb8ff2"
-  },
-  {
     "company": "Context Labs",
     "title": "Senior Backend Engineer - Data Platforms",
     "location": "Amsterdam, Netherlands, Netherlands",
@@ -946,17 +913,6 @@
     "apply_url": "https://jobs.sendcloud.com/jobs/8477919-senior-backend-engineer"
   },
   {
-    "company": "Arista Networks",
-    "title": "Senior Software Engineer - Layer1 - C++",
-    "location": "Dublin, County Dublin, ie",
-    "country": "IE",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-09-25T00:00:00Z",
-    "apply_url": "https://jobs.smartrecruiters.com/aristanetworks/744000151901889"
-  },
-  {
     "company": "Nebius",
     "title": "Senior Product Manager, Search Infrastructure",
     "location": "Amsterdam, Netherlands",
@@ -966,6 +922,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-09-08T17:09:38Z",
     "apply_url": "https://careers.nebius.com/?gh_jid=4971190101"
+  },
+  {
+    "company": "Nebius",
+    "title": "Senior Product Manager, Vertical Search",
+    "location": "Amsterdam, Netherlands",
+    "country": "NL",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-09-08T11:37:20Z",
+    "apply_url": "https://careers.nebius.com/?gh_jid=4970709101"
   },
   {
     "company": "Marsh",
@@ -988,6 +955,17 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-09-02T00:00:00Z",
     "apply_url": "https://mmc.wd1.myworkdayjobs.com/careers/job/Amsterdam---Strawinskylaan-381/Oliver-Wyman---Data---Analytics-Intern-Analyst----Amsterdam_R_364450-1"
+  },
+  {
+    "company": "WeTravel",
+    "title": "Senior Software Engineer, Developer Experience (Platform Team)",
+    "location": "Amsterdam",
+    "country": "NL",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-08-18T07:20:54Z",
+    "apply_url": "https://jobs.ashbyhq.com/wetravel/da929e4f-e4ab-411a-bb83-5d7cf45748db/application"
   },
   {
     "company": "Surfly",
@@ -1089,28 +1067,6 @@
     "apply_url": "https://mmc.wd1.myworkdayjobs.com/careers/job/Amsterdam---Strawinskylaan-381/Oliver-Wyman---Data---Analytics----Senior--Analyst---Amsterdam_R_307077"
   },
   {
-    "company": "Databricks",
-    "title": "Staff Software Engineer - Backend",
-    "location": "Amsterdam, Netherlands",
-    "country": "NL",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2025-06-08T23:00:28Z",
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8029674002"
-  },
-  {
-    "company": "Databricks",
-    "title": "Senior Software Engineer - Backend",
-    "location": "Amsterdam, Netherlands",
-    "country": "NL",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2025-06-08T22:54:05Z",
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8029671002"
-  },
-  {
     "company": "Workster Jobs",
     "title": "Sr Data Scientist - Causal Interference - Munich, Germany",
     "location": "Munich",
@@ -1131,6 +1087,17 @@
     "workplace_type": "onsite",
     "posted_at": "2025-04-01T07:16:36Z",
     "apply_url": "https://jobs.smartrecruiters.com/Coolblue/744000051211648-product-owner-warehouse-tilburg?oga=true"
+  },
+  {
+    "company": "Arista Networks",
+    "title": "Software Engineer Cloud EOS Team (Poland/Romania/Hungary/Greece)",
+    "location": "Remote, ie",
+    "country": "IE",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2025-03-27T00:00:00Z",
+    "apply_url": "https://jobs.smartrecruiters.com/aristanetworks/744000050199285"
   },
   {
     "company": "Wallapop",
@@ -1321,17 +1288,6 @@
   },
   {
     "company": "Optics11",
-    "title": "Senior Embedded Software Test Engineer",
-    "location": "Amsterdam, Noord-Holland, Netherlands",
-    "country": "NL",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": null,
-    "apply_url": "https://optics11.recruitee.com/o/senior-embedded-software-test-engineer/c/new"
-  },
-  {
-    "company": "Optics11",
     "title": "Senior Integration Software Engineer",
     "location": "Amsterdam, Noord-Holland, Netherlands",
     "country": "NL",
@@ -1340,6 +1296,17 @@
     "workplace_type": "unknown",
     "posted_at": null,
     "apply_url": "https://optics11.recruitee.com/o/senior-integration-software-engineer-1/c/new"
+  },
+  {
+    "company": "Optics11",
+    "title": "Senior Product Marketing Manager",
+    "location": "Amsterdam, Noord-Holland, Netherlands",
+    "country": "NL",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://optics11.recruitee.com/o/senior-product-marketing-manager/c/new"
   },
   {
     "company": "Ornua Co-operative Limited",
@@ -1351,17 +1318,6 @@
     "workplace_type": "unknown",
     "posted_at": null,
     "apply_url": "https://careers.ornua.com/job/Dublin-Data-Analyst-D02-H638/1380722857/"
-  },
-  {
-    "company": "ViCentra B.V.",
-    "title": "Embedded Software Engineer",
-    "location": "Utrecht, Utrecht, Netherlands",
-    "country": "NL",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": null,
-    "apply_url": "https://vicentra.recruitee.com/o/embedded-software-engineer-1/c/new"
   },
   {
     "company": "Vitestro",
