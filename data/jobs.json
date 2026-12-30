@@ -1,25 +1,25 @@
 [
   {
-    "company": "Experiencegift",
-    "title": "Finance AI & Automation Analyst",
-    "location": "Amsterdam, Noord-Holland, Netherlands",
+    "company": "BridgeFund",
+    "title": "Data Scientist",
+    "location": "Amsterdam, Noord-Holland, Nederland",
     "country": "NL",
-    "salary": "EUR 55,000–70,000",
-    "visa_status": "stated_yes",
+    "salary": "EUR 5,085–5,743",
+    "visa_status": "registry_employer",
     "workplace_type": "unknown",
-    "posted_at": "2026-12-22T13:04:22Z",
-    "apply_url": "https://experiencegift.recruitee.com/o/finance-ai-automation-analyst/c/new"
+    "posted_at": "2026-12-28T14:57:25Z",
+    "apply_url": "https://bridgefund.recruitee.com/o/data-scientist-3/c/new"
   },
   {
-    "company": "Clera",
-    "title": "Backend Engineer",
-    "location": "Berlin",
-    "country": "DE",
-    "salary": "EUR 80,000–120,000/year",
-    "visa_status": "stated_yes",
-    "workplace_type": "onsite",
-    "posted_at": "2026-12-17T17:12:56Z",
-    "apply_url": "https://jobs.ashbyhq.com/Clera/e904057c-d887-428f-8b45-156de5834c2e/application"
+    "company": "Athora Netherlands",
+    "title": "Valuations & Data Analyst",
+    "location": "Amsterdam, Noord-Holland, Nederland",
+    "country": "NL",
+    "salary": "EUR 5,082–6,776",
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-16T16:11:16Z",
+    "apply_url": "https://athora.recruitee.com/o/valuations-data-analyst/c/new"
   },
   {
     "company": "UAB-ONLINE B.V.",
@@ -31,28 +31,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-15T09:33:37Z",
     "apply_url": "https://careers.uab-online.com/o/maritime-product-builder-product-owner-analyst-1/c/new"
-  },
-  {
-    "company": "Workday",
-    "title": "Senior Software Development Engineer",
-    "location": "Ireland",
-    "country": "IE",
-    "salary": "EUR 86,400–129,600/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-15T00:24:29Z",
-    "apply_url": "https://www.welcometothejungle.com/en/companies/WsfyIG/jobs/senior-software-development-engineer_ie_7xffop4g"
-  },
-  {
-    "company": "Workday",
-    "title": "Senior Software Engineer (Distributed Systems)",
-    "location": "Ireland",
-    "country": "IE",
-    "salary": "EUR 96,000–144,000/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-15T00:24:28Z",
-    "apply_url": "https://www.welcometothejungle.com/en/companies/WsfyIG/jobs/senior-software-engineer-distributed-systems_ie_rayxh2vz"
   },
   {
     "company": "Workday",
@@ -88,6 +66,17 @@
     "apply_url": "https://jobs.ashbyhq.com/Clera/69cdf91a-888a-4808-9868-dae8fb321e6d/application"
   },
   {
+    "company": "GeriMedica",
+    "title": "Product Owner Financiën & Administratie – Ysis (langdurige zorg)",
+    "location": "Amsterdam, Noord-Holland, Netherlands",
+    "country": "NL",
+    "salary": "EUR 50,000–75,000",
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-07T09:54:28Z",
+    "apply_url": "https://gerimedica.recruitee.com/o/product-owner-financien-administratie-ysis-langdurige-zorg/c/new"
+  },
+  {
     "company": "DPG Media",
     "title": "Senior Backend Engineer - GenAI Platform",
     "location": "Amsterdam, Noord-Holland, Nederland",
@@ -110,6 +99,17 @@
     "apply_url": "https://jobs.ashbyhq.com/clickhouse/5be47330-6fe8-4bd9-968f-fccda175f9f9/application"
   },
   {
+    "company": "Athora Netherlands",
+    "title": "Data & Insights Analyst",
+    "location": "Amsterdam, Noord-Holland, Nederland",
+    "country": "NL",
+    "salary": "EUR 5,082–6,776",
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-11-02T07:31:37Z",
+    "apply_url": "https://athora.recruitee.com/o/data-insights-analyst/c/new"
+  },
+  {
     "company": "DPG Media",
     "title": "Backend Engineer, GenAI Platform",
     "location": "Amsterdam, Noord-Holland, Nederland",
@@ -121,15 +121,15 @@
     "apply_url": "https://vacatures.dpgmedia.nl/o/backend-engineer-genai-platform/c/new"
   },
   {
-    "company": "DPG Media",
-    "title": "Product Owner",
-    "location": "Amsterdam, Noord-Holland, Nederland",
+    "company": "Fidamy",
+    "title": "Senior Software Engineer",
+    "location": "Amsterdam",
     "country": "NL",
-    "salary": "EUR 3,500–5,000",
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-10-15T09:42:00Z",
-    "apply_url": "https://vacatures.dpgmedia.nl/o/product-owner-10/c/new"
+    "salary": "EUR 60,000–80,000/year",
+    "visa_status": "stated_yes",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-09-14T15:19:32Z",
+    "apply_url": "https://jobs.ashbyhq.com/fidamy/6d176022-56e0-4cdd-819e-ea31909ea290/application"
   },
   {
     "company": "Dyflexis",
@@ -154,6 +154,50 @@
     "apply_url": "https://careers.linkit.nl/o/senior-product-owner/c/new"
   },
   {
+    "company": "Prosus",
+    "title": "Senior Product Designer (UI)",
+    "location": "Amsterdam",
+    "country": "NL",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-29T11:53:32Z",
+    "apply_url": "https://jobs.ashbyhq.com/prosus/7a7a475a-f9ed-48e2-a69a-8affb58da09f/application"
+  },
+  {
+    "company": "Nederlandse Voedsel- en Warenautoriteit",
+    "title": "IT Product Owner Digitale Opsporing & Data-innovatie",
+    "location": "Nederland",
+    "country": "NL",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-29T00:32:43Z",
+    "apply_url": "https://www.adzuna.nl/land/ad/6023998899?se=3O9Xj6UD8hGI87DNy_gAyQ&utm_medium=api&utm_source=fdc573a8&v=2160B286535451CD5FC088A64181279F03B265C6"
+  },
+  {
+    "company": "Wolters Kluwer",
+    "title": "Director, Product Intelligence",
+    "location": "NLD - Alphen Aan Den Rijn | DEU - Huerth | BEL - Mechelen | POL - Gdansk | ITA - Milan, Via Bisceglie",
+    "country": "NL",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-28T00:00:00Z",
+    "apply_url": "https://wk.wd3.myworkdayjobs.com/external/job/NLD---Alphen-Aan-Den-Rijn/Director--Product-Intelligence_R0061469"
+  },
+  {
+    "company": "Helin Data",
+    "title": "Senior Software Engineer (AI & ML)",
+    "location": "Rijswijk,Hybrid",
+    "country": "NL",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-24T13:16:14Z",
+    "apply_url": "https://helin-data.jobs.personio.com/job/2950687"
+  },
+  {
     "company": "Trengo",
     "title": "Junior Data Analyst",
     "location": "Utrecht",
@@ -163,6 +207,17 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-12-24T11:33:34Z",
     "apply_url": "https://jobs.ashbyhq.com/careerstrengo/c04390b8-7f4c-407d-9921-aab935d83b49/application"
+  },
+  {
+    "company": "Travglen Ltd.",
+    "title": "Business Intelligence Analyst",
+    "location": "Ireland",
+    "country": "IE",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-24T11:30:00Z",
+    "apply_url": "https://europa.eu/eures/portal/jv-se/jv-details/SlY6YzgzZjhlODQyZDg3NGI5ZTg0NGJmOGRhYWVkY2JlZjQgMTg?lang=en"
   },
   {
     "company": "Sendcloud",
@@ -242,6 +297,17 @@
     "apply_url": "https://careers.meadjohnsonnijmegen.com/jobs/8940244-medior-product-development-scientist"
   },
   {
+    "company": "Rainforest Alliance",
+    "title": "Product Owner",
+    "location": "Amsterdam, NL, Netherlands; London, GB, United Kingdom",
+    "country": "NL",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-23T11:57:20Z",
+    "apply_url": "https://recruiting.ultipro.com/RAI1015FORES/JobBoard/7a1c3d86-f0fa-4e0e-a501-dcfedd4f7d8c/OpportunityDetail?opportunityId=fcd1aa01-a3ea-4626-87b8-7dd6552e94c3"
+  },
+  {
     "company": "MongoDB",
     "title": "Software Engineer 3, Atlas Growth",
     "location": "Dublin, Ireland",
@@ -264,15 +330,15 @@
     "apply_url": "https://jobs.ashbyhq.com/sensorfact/cac6fa83-153d-4c94-b778-57837cdeb117/application"
   },
   {
-    "company": "Microsoft",
-    "title": "Data Center Technician (shift)",
-    "location": "Middenmeer, NH, NL",
-    "country": "NL",
+    "company": "FUTURE DIRECT PROFESSIONAL SERVICES LIMITED",
+    "title": "Waste Operations Data Analyst",
+    "location": "Ireland",
+    "country": "IE",
     "salary": null,
     "visa_status": "registry_employer",
-    "workplace_type": "onsite",
-    "posted_at": "2026-12-22T10:59:34Z",
-    "apply_url": "https://microsoft.eightfold.ai/careers/job/1970393557146555"
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-22T11:30:00Z",
+    "apply_url": "https://europa.eu/eures/portal/jv-se/jv-details/SlY6NDNkMmFiNzdkNzAzNGUyZGI1MzkxMzQ3MzRkMGQ5NjIgMTg?lang=en"
   },
   {
     "company": "MongoDB",
@@ -286,26 +352,15 @@
     "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8306658"
   },
   {
-    "company": "MongoDB",
-    "title": "Senior Software Engineer",
-    "location": "Cork, Ireland; Dublin, Ireland",
-    "country": "IE",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-22T10:32:40Z",
-    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8326871"
-  },
-  {
-    "company": "Zanders",
-    "title": "Senior Product Engineer",
-    "location": "Zagreb, Croatia; Utrecht, Netherlands",
+    "company": "Bakken & Bæck",
+    "title": "AI Product Manager",
+    "location": "Amsterdam, Netherlands; Barcelona, Spain; Berlin, Germany; Bonn, Germany; London, United Kingdom; Oslo, Norway",
     "country": "NL",
     "salary": null,
     "visa_status": "registry_employer",
     "workplace_type": "unknown",
-    "posted_at": "2026-12-22T08:57:00Z",
-    "apply_url": "https://careers.zandersgroup.com/jobs/8932993-senior-product-engineer"
+    "posted_at": "2026-12-22T10:16:33Z",
+    "apply_url": "https://bakkenbaeck.teamtailor.com/jobs/8933753-ai-product-manager"
   },
   {
     "company": "Arista Networks",
@@ -352,15 +407,26 @@
     "apply_url": "https://jobs.smartrecruiters.com/Primark/744000168293119-product-technologist?oga=true"
   },
   {
-    "company": "Microsoft",
-    "title": "Data Center Critical Environment Technician Manager",
-    "location": "Middenmeer, NH, NL",
-    "country": "NL",
+    "company": "Bizimply",
+    "title": "Product Manager - Technical, Integrations",
+    "location": "Ireland",
+    "country": "IE",
     "salary": null,
     "visa_status": "registry_employer",
-    "workplace_type": "onsite",
-    "posted_at": "2026-12-21T11:43:52Z",
-    "apply_url": "https://microsoft.eightfold.ai/careers/job/1970393557140016"
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-21T11:42:41Z",
+    "apply_url": "https://bizimply.pinpointhq.com/en/postings/aee90bbe-acb5-46c0-8928-26171fded262"
+  },
+  {
+    "company": "Bizimply",
+    "title": "Product Manager - Customer Readiness",
+    "location": "Ireland",
+    "country": "IE",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-21T11:25:24Z",
+    "apply_url": "https://bizimply.pinpointhq.com/en/postings/ccbeb9b7-0bca-41b5-b2ca-285c71ff0292"
   },
   {
     "company": "Vattenfall",
@@ -396,15 +462,15 @@
     "apply_url": "https://careers.verisure.com/global/en/job/r2026120502"
   },
   {
-    "company": "Wolters Kluwer",
-    "title": "Senior Product Software Engineer - DevSecOps & Platform Automation",
-    "location": "NLD - Alphen Aan Den Rijn",
-    "country": "NL",
+    "company": "HARUHAVEN LIMITED",
+    "title": "Data & Business Analyst",
+    "location": "Ireland",
+    "country": "IE",
     "salary": null,
     "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-12-19T00:00:00Z",
-    "apply_url": "https://wk.wd3.myworkdayjobs.com/external/job/NLD---Alphen-Aan-Den-Rijn/Senior-Product-Software-Engineer---DevSecOps---Platform-Automation_R0062115-2"
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-18T15:30:01Z",
+    "apply_url": "https://europa.eu/eures/portal/jv-se/jv-details/SlY6ZDA5NTUxZjA5YjVhNDhjZGIxNTNjOTQ2YzM1MTA3MGIgMTg?lang=en"
   },
   {
     "company": "MongoDB",
@@ -416,17 +482,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-18T15:26:02Z",
     "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8495000"
-  },
-  {
-    "company": "MATCHWORNSHIRT B.V.",
-    "title": "Product Engineer (Full-stack)",
-    "location": "Amsterdam, Noord-Holland, Netherlands",
-    "country": "NL",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-18T12:22:14Z",
-    "apply_url": "https://careers.mws.com/o/product-engineer-full-stack/c/new"
   },
   {
     "company": "Vattenfall",
@@ -451,15 +506,15 @@
     "apply_url": "https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Data-Analyst-Intern_366375"
   },
   {
-    "company": "Vesper",
-    "title": "Product Management (Data) - Part-time (Temporary, up to 6 months)",
-    "location": "Amsterdam, Noord-Holland, Netherlands",
-    "country": "NL",
+    "company": "Workday",
+    "title": "Senior Software Engineer -Orchestrate AI Engineering",
+    "location": "Ireland, Dublin",
+    "country": "IE",
     "salary": null,
     "visa_status": "registry_employer",
     "workplace_type": "unknown",
-    "posted_at": "2026-12-16T13:25:14Z",
-    "apply_url": "https://jobs.vespertool.com/o/product-management-data-part-time-temporary-up-to-6-months/c/new"
+    "posted_at": "2026-12-17T00:00:00Z",
+    "apply_url": "https://workday.wd5.myworkdayjobs.com/workday/job/Ireland-Dublin/Senior-Software-Engineer--Orchestrate-AI-Engineering_JR-0112617"
   },
   {
     "company": "Uisce Éireann",
@@ -495,15 +550,15 @@
     "apply_url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167236919-senior-mep-estimator-cost-consultant-data-centres?oga=true"
   },
   {
-    "company": "Genmab",
-    "title": "Intern, CMC Product Development (Project: Data-Driven Antibody Developability Profiling)",
-    "location": "Utrecht, Netherlands",
+    "company": "Nebius",
+    "title": "Head of Data Centre Economics",
+    "location": "Amsterdam, Netherlands; London, United Kingdom",
     "country": "NL",
     "salary": null,
     "visa_status": "registry_employer",
     "workplace_type": "unknown",
-    "posted_at": "2026-12-15T00:00:00Z",
-    "apply_url": "https://careers.genmab.com/global/en/job/R18742"
+    "posted_at": "2026-12-14T12:22:15Z",
+    "apply_url": "https://careers.nebius.com/?gh_jid=5073805101"
   },
   {
     "company": "Keylane",
@@ -515,17 +570,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-14T08:44:01Z",
     "apply_url": "https://apply.workable.com/j/681A65A049"
-  },
-  {
-    "company": "Datasnipper",
-    "title": "Senior Product Manager (Client Communication)",
-    "location": "Netherlands",
-    "country": "NL",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-14T00:08:44Z",
-    "apply_url": "https://www.welcometothejungle.com/en/companies/nGbUrV/jobs/senior-product-manager-client-communication_nl_aerjz2bs"
   },
   {
     "company": "Mollie",
@@ -570,6 +614,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-09T08:19:49Z",
     "apply_url": "https://apply.workable.com/j/0C961B10D4"
+  },
+  {
+    "company": "MongoDB",
+    "title": "Senior Tax Analyst",
+    "location": "Cork, Ireland; Dublin, Ireland",
+    "country": "IE",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-08T16:44:53Z",
+    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8443961"
   },
   {
     "company": "Mollie",
@@ -649,17 +704,6 @@
     "apply_url": "https://multiversecomputing.teamtailor.com/jobs/8818993-strategic-account-executive-ai-data-centers-gigafactories-mid-level"
   },
   {
-    "company": "BearingPoint Ireland",
-    "title": "Head of Data Analytics and AI, Director",
-    "location": "Dublin",
-    "country": "IE",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-11-30T16:57:11Z",
-    "apply_url": "https://job-boards.eu.greenhouse.io/bearingpoint/jobs/4976347101"
-  },
-  {
     "company": "DataSnipper",
     "title": "Group Product Manager, Alwin Platform",
     "location": "Amsterdam",
@@ -682,26 +726,15 @@
     "apply_url": "https://jobs.ashbyhq.com/Protex%20AI/bc0d5cf5-55f5-4241-8c1e-a3487c820d91/application"
   },
   {
-    "company": "Kaseya",
-    "title": "Staff SOC Analyst (Threat Detection & Incident Response)",
-    "location": "Dublin, Ireland",
-    "country": "IE",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-11-23T15:23:50Z",
-    "apply_url": "https://www.kaseya.com/careers/jobs/id/6240621004/?gh_jid=6240621004"
-  },
-  {
-    "company": "Schuberg Philis",
-    "title": "Platform Engineer - Data Resilience and Recovery platform",
-    "location": "Schiphol-Rijk, North Holland, Netherlands",
+    "company": "DataSnipper",
+    "title": "Senior Product Manager, Financial Statement Suite",
+    "location": "Amsterdam",
     "country": "NL",
     "salary": null,
     "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-11-20T10:32:45Z",
-    "apply_url": "https://schubergphilis.com/careers/8210445003?greenhouse=1&gh_jid=8210445003"
+    "workplace_type": "hybrid",
+    "posted_at": "2026-11-26T08:29:38Z",
+    "apply_url": "https://jobs.ashbyhq.com/datasnipper/38a76649-4cc4-4c96-bea4-965edc106d04/application"
   },
   {
     "company": "Prosus",
@@ -737,17 +770,6 @@
     "apply_url": "https://apply.workable.com/j/D1FE386575"
   },
   {
-    "company": "WeTravel",
-    "title": "Senior Product Engineer - Booking Management",
-    "location": "Amsterdam",
-    "country": "NL",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-11-10T15:21:24Z",
-    "apply_url": "https://jobs.ashbyhq.com/wetravel/0cec05be-d01c-41e4-ad37-a0ab6ca21161/application"
-  },
-  {
     "company": "lemonade",
     "title": "Senior Backend Engineer, Pricing Platform",
     "location": "EU",
@@ -757,17 +779,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-11-05T13:33:18Z",
     "apply_url": "https://jobs.ashbyhq.com/Lemonade/501ec749-6957-4e5d-ba8a-8ba14abd4973/application"
-  },
-  {
-    "company": "Nebius",
-    "title": "Data Center Warehouse Specialist",
-    "location": "Amsterdam, Netherlands",
-    "country": "NL",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-11-03T13:57:26Z",
-    "apply_url": "https://careers.nebius.com/?gh_jid=5010282101"
   },
   {
     "company": "lemonade",
@@ -801,17 +812,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-10-30T00:00:00Z",
     "apply_url": "https://careers.arm.com/job/lund/graduate-software-engineer-system-test-graphics/33099/102639183872"
-  },
-  {
-    "company": "SurePay",
-    "title": "Data Scientist",
-    "location": "Utrecht",
-    "country": "NL",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-10-29T13:57:18Z",
-    "apply_url": "https://job-boards.eu.greenhouse.io/surepay/jobs/5020739101"
   },
   {
     "company": "Turner & Townsend",
@@ -1056,6 +1056,17 @@
     "apply_url": "https://mmc.wd1.myworkdayjobs.com/careers/job/Amsterdam---Strawinskylaan-381/Oliver-Wyman---Data---Analytics----Senior--Analyst---Amsterdam_R_307077"
   },
   {
+    "company": "Databricks",
+    "title": "Senior Software Engineer - Backend",
+    "location": "Amsterdam, Netherlands",
+    "country": "NL",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2025-06-08T22:54:05Z",
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8029671002"
+  },
+  {
     "company": "Workster Jobs",
     "title": "Sr Data Scientist - Causal Interference - Munich, Germany",
     "location": "Munich",
@@ -1166,17 +1177,6 @@
     "apply_url": "https://creativeclicks.recruitee.com/o/ai-product-owner/c/new"
   },
   {
-    "company": "Devleaps",
-    "title": "Senior Data Consultant",
-    "location": "Hoofddorp , Noord-Holland, Netherlands",
-    "country": "NL",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": null,
-    "apply_url": "https://devleaps.recruitee.com/o/senior-data-consultant/c/new"
-  },
-  {
     "company": "Fastned",
     "title": "Backend Engineer - Payments Team",
     "location": "Amsterdam, Noord-Holland, Netherlands",
@@ -1186,17 +1186,6 @@
     "workplace_type": "unknown",
     "posted_at": null,
     "apply_url": "https://fastned.recruitee.com/o/backend-engineer-payments-team/c/new"
-  },
-  {
-    "company": "Fastned",
-    "title": "Interim Business Analyst (Business Case & Financial Modelling)",
-    "location": "Amsterdam, Noord-Holland, Netherlands",
-    "country": "NL",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": null,
-    "apply_url": "https://fastned.recruitee.com/o/interim-business-analyst-business-case-financial-modelling/c/new"
   },
   {
     "company": "Fastned",
@@ -1221,6 +1210,17 @@
     "apply_url": "https://fastned.recruitee.com/o/product-manager-payments-3/c/new"
   },
   {
+    "company": "Fastned",
+    "title": "Senior Backend Engineer - Operator Team",
+    "location": "Amsterdam, Noord-Holland, Netherlands",
+    "country": "NL",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://fastned.recruitee.com/o/senior-backend-engineer-operator-team/c/new"
+  },
+  {
     "company": "Interrail B.V.",
     "title": "Product Design Lead",
     "location": "Utrecht , Utrecht, Netherlands",
@@ -1230,17 +1230,6 @@
     "workplace_type": "unknown",
     "posted_at": null,
     "apply_url": "https://interrail.recruitee.com/o/product-design-lead/c/new"
-  },
-  {
-    "company": "LeydenJar Technologies",
-    "title": "Junior Electrolyte Scientist-Engineer",
-    "location": "Leiden, Zuid-Holland, Netherlands",
-    "country": "NL",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": null,
-    "apply_url": "https://leydenjar.recruitee.com/o/junior-electrolyte-scientist-engineer/c/new"
   },
   {
     "company": "LLEVERAGE",
