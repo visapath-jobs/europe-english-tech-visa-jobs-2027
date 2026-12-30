@@ -1,16 +1,5 @@
 [
   {
-    "company": "BridgeFund",
-    "title": "Data Scientist",
-    "location": "Amsterdam, Noord-Holland, Nederland",
-    "country": "NL",
-    "salary": "EUR 5,085–5,743",
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-28T14:57:25Z",
-    "apply_url": "https://bridgefund.recruitee.com/o/data-scientist-3/c/new"
-  },
-  {
     "company": "Athora Netherlands",
     "title": "Valuations & Data Analyst",
     "location": "Amsterdam, Noord-Holland, Nederland",
@@ -34,6 +23,39 @@
   },
   {
     "company": "Workday",
+    "title": "Principal Forward Deployed Engineer (Software Development)",
+    "location": "Ireland",
+    "country": "IE",
+    "salary": "EUR 104,000–156,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-15T00:24:31Z",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/WsfyIG/jobs/principal-forward-deployed-engineer-software-development_ie_rr4pjw3z"
+  },
+  {
+    "company": "Workday",
+    "title": "Senior Software Development Engineer",
+    "location": "Ireland",
+    "country": "IE",
+    "salary": "EUR 86,400–129,600/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-15T00:24:29Z",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/WsfyIG/jobs/senior-software-development-engineer_ie_7xffop4g"
+  },
+  {
+    "company": "Workday",
+    "title": "Senior Software Engineer (Distributed Systems)",
+    "location": "Ireland",
+    "country": "IE",
+    "salary": "EUR 96,000–144,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-15T00:24:28Z",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/WsfyIG/jobs/senior-software-engineer-distributed-systems_ie_rayxh2vz"
+  },
+  {
+    "company": "Workday",
     "title": "Site Reliability Engineer (Data Platform)",
     "location": "Ireland",
     "country": "IE",
@@ -42,17 +64,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-15T00:24:28Z",
     "apply_url": "https://www.welcometothejungle.com/en/companies/WsfyIG/jobs/data-platform-engineer-cybersecurity_ie_3tguj3fm"
-  },
-  {
-    "company": "Workday",
-    "title": "Senior Software Development Engineer (Distributed Systems)",
-    "location": "Ireland",
-    "country": "IE",
-    "salary": "EUR 96,000–144,000/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-15T00:24:25Z",
-    "apply_url": "https://www.welcometothejungle.com/en/companies/WsfyIG/jobs/senior-software-development-engineer-distributed-systems_ie_p657azus"
   },
   {
     "company": "Clera",
@@ -352,6 +363,17 @@
     "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8306658"
   },
   {
+    "company": "MongoDB",
+    "title": "Senior Software Engineer",
+    "location": "Cork, Ireland; Dublin, Ireland",
+    "country": "IE",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-22T10:32:40Z",
+    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8326871"
+  },
+  {
     "company": "Bakken & Bæck",
     "title": "AI Product Manager",
     "location": "Amsterdam, Netherlands; Barcelona, Spain; Berlin, Germany; Bonn, Germany; London, United Kingdom; Oslo, Norway",
@@ -506,17 +528,6 @@
     "apply_url": "https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Data-Analyst-Intern_366375"
   },
   {
-    "company": "Workday",
-    "title": "Senior Software Engineer -Orchestrate AI Engineering",
-    "location": "Ireland, Dublin",
-    "country": "IE",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-17T00:00:00Z",
-    "apply_url": "https://workday.wd5.myworkdayjobs.com/workday/job/Ireland-Dublin/Senior-Software-Engineer--Orchestrate-AI-Engineering_JR-0112617"
-  },
-  {
     "company": "Uisce Éireann",
     "title": "Asset Data Analyst - Provision",
     "location": "Colvill House, Dublin 1, Ireland",
@@ -614,17 +625,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-09T08:19:49Z",
     "apply_url": "https://apply.workable.com/j/0C961B10D4"
-  },
-  {
-    "company": "MongoDB",
-    "title": "Senior Tax Analyst",
-    "location": "Cork, Ireland; Dublin, Ireland",
-    "country": "IE",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-08T16:44:53Z",
-    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8443961"
   },
   {
     "company": "Mollie",
@@ -770,6 +770,17 @@
     "apply_url": "https://apply.workable.com/j/D1FE386575"
   },
   {
+    "company": "DataSnipper",
+    "title": "Staff Software Engineer - Alwin",
+    "location": "Amsterdam",
+    "country": "NL",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-11-05T20:13:04Z",
+    "apply_url": "https://jobs.ashbyhq.com/datasnipper/8452cec5-3394-419b-abe6-31fe9ccc3d2c/application"
+  },
+  {
     "company": "lemonade",
     "title": "Senior Backend Engineer, Pricing Platform",
     "location": "EU",
@@ -858,6 +869,17 @@
     "apply_url": "https://fortaegis.teamtailor.com/jobs/8626786-full-stack-software-engineer"
   },
   {
+    "company": "ThreatDown",
+    "title": "Principal Software Engineer (MacOS) - Remote EU",
+    "location": "Ireland",
+    "country": "IE",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-10-27T15:45:14Z",
+    "apply_url": "https://ats.rippling.com/threatdown/jobs/39ddc66a-bfe8-4454-bf28-af3659fb8ff2"
+  },
+  {
     "company": "Context Labs",
     "title": "Senior Backend Engineer - Data Platforms",
     "location": "Amsterdam, Netherlands, Netherlands",
@@ -944,17 +966,6 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-09-02T00:00:00Z",
     "apply_url": "https://mmc.wd1.myworkdayjobs.com/careers/job/Amsterdam---Strawinskylaan-381/Oliver-Wyman---Data---Analytics-Intern-Analyst----Amsterdam_R_364450-1"
-  },
-  {
-    "company": "WeTravel",
-    "title": "Senior Software Engineer, Developer Experience (Platform Team)",
-    "location": "Amsterdam",
-    "country": "NL",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-08-18T07:20:54Z",
-    "apply_url": "https://jobs.ashbyhq.com/wetravel/da929e4f-e4ab-411a-bb83-5d7cf45748db/application"
   },
   {
     "company": "Surfly",
@@ -1057,6 +1068,17 @@
   },
   {
     "company": "Databricks",
+    "title": "Staff Software Engineer - Backend",
+    "location": "Amsterdam, Netherlands",
+    "country": "NL",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2025-06-08T23:00:28Z",
+    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8029674002"
+  },
+  {
+    "company": "Databricks",
     "title": "Senior Software Engineer - Backend",
     "location": "Amsterdam, Netherlands",
     "country": "NL",
@@ -1087,17 +1109,6 @@
     "workplace_type": "onsite",
     "posted_at": "2025-04-01T07:16:36Z",
     "apply_url": "https://jobs.smartrecruiters.com/Coolblue/744000051211648-product-owner-warehouse-tilburg?oga=true"
-  },
-  {
-    "company": "Arista Networks",
-    "title": "Software Engineer Cloud EOS Team (Poland/Romania/Hungary/Greece)",
-    "location": "Remote, ie",
-    "country": "IE",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2025-03-27T00:00:00Z",
-    "apply_url": "https://jobs.smartrecruiters.com/aristanetworks/744000050199285"
   },
   {
     "company": "Wallapop",
@@ -1153,17 +1164,6 @@
     "workplace_type": "unknown",
     "posted_at": null,
     "apply_url": "https://careers.ey.com/ey/job/Dublin-2-FS-Technology-Consulting-AI-and-Data-Forward-Deployed-AI-Engineer-Manager-Dublin/1414309133/"
-  },
-  {
-    "company": "EY Global Services",
-    "title": "FS Technology Consulting - Modern Engineering - Software Engineer - Senior Consultant - Dublin",
-    "location": "Dublin 2, IE",
-    "country": "IE",
-    "salary": null,
-    "visa_status": "stated_yes",
-    "workplace_type": "unknown",
-    "posted_at": null,
-    "apply_url": "https://careers.ey.com/ey/job/Dublin-2-FS-Technology-Consulting-Modern-Engineering-Software-Engineer-Senior-Consultant-Dublin/1443665033/"
   },
   {
     "company": "Creative Clicks B.V.",
@@ -1307,6 +1307,17 @@
     "workplace_type": "unknown",
     "posted_at": null,
     "apply_url": "https://careers.ornua.com/job/Dublin-Data-Analyst-D02-H638/1380722857/"
+  },
+  {
+    "company": "ViCentra B.V.",
+    "title": "Embedded Software Engineer",
+    "location": "Utrecht, Utrecht, Netherlands",
+    "country": "NL",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://vicentra.recruitee.com/o/embedded-software-engineer-1/c/new"
   },
   {
     "company": "Vitestro",
