@@ -11,6 +11,17 @@
     "apply_url": "https://bridgefund.recruitee.com/o/data-scientist-3/c/new"
   },
   {
+    "company": "Clera",
+    "title": "Founding Engineer",
+    "location": "Munich",
+    "country": "DE",
+    "salary": "EUR 70,000–100,000/year",
+    "visa_status": "stated_yes",
+    "workplace_type": "onsite",
+    "posted_at": "2026-12-27T17:07:16Z",
+    "apply_url": "https://jobs.ashbyhq.com/Clera/ef32a9df-269d-43f5-a113-90365a4c362f/application"
+  },
+  {
     "company": "Athora Netherlands",
     "title": "Valuations & Data Analyst",
     "location": "Amsterdam, Noord-Holland, Nederland",
@@ -42,17 +53,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-15T00:24:28Z",
     "apply_url": "https://www.welcometothejungle.com/en/companies/WsfyIG/jobs/data-platform-engineer-cybersecurity_ie_3tguj3fm"
-  },
-  {
-    "company": "Workday",
-    "title": "Senior Software Development Engineer (Distributed Systems)",
-    "location": "Ireland",
-    "country": "IE",
-    "salary": "EUR 96,000–144,000/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-15T00:24:25Z",
-    "apply_url": "https://www.welcometothejungle.com/en/companies/WsfyIG/jobs/senior-software-development-engineer-distributed-systems_ie_p657azus"
   },
   {
     "company": "Clera",
@@ -88,17 +88,6 @@
     "apply_url": "https://vacatures.dpgmedia.nl/o/senior-backend-engineer-genai-platform/c/new"
   },
   {
-    "company": "ClickHouse",
-    "title": "Senior Software Engineer - Cloud Partner Integrations",
-    "location": "The Netherlands",
-    "country": "NL",
-    "salary": "USD 170,000–238,000/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-11-18T21:53:26Z",
-    "apply_url": "https://jobs.ashbyhq.com/clickhouse/5be47330-6fe8-4bd9-968f-fccda175f9f9/application"
-  },
-  {
     "company": "Athora Netherlands",
     "title": "Data & Insights Analyst",
     "location": "Amsterdam, Noord-Holland, Nederland",
@@ -119,17 +108,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-10-21T11:55:52Z",
     "apply_url": "https://vacatures.dpgmedia.nl/o/backend-engineer-genai-platform/c/new"
-  },
-  {
-    "company": "Fidamy",
-    "title": "Senior Software Engineer",
-    "location": "Amsterdam",
-    "country": "NL",
-    "salary": "EUR 60,000–80,000/year",
-    "visa_status": "stated_yes",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-09-14T15:19:32Z",
-    "apply_url": "https://jobs.ashbyhq.com/fidamy/6d176022-56e0-4cdd-819e-ea31909ea290/application"
   },
   {
     "company": "Dyflexis",
@@ -165,6 +143,17 @@
     "apply_url": "https://jobs.ashbyhq.com/prosus/7a7a475a-f9ed-48e2-a69a-8affb58da09f/application"
   },
   {
+    "company": "QuantWare",
+    "title": "Process Development Engineer",
+    "location": "Delft",
+    "country": "NL",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2026-12-29T08:06:57Z",
+    "apply_url": "https://jobs.ashbyhq.com/quantware/5175318f-0973-4cca-ab76-2b8f4ad30703/application"
+  },
+  {
     "company": "Nederlandse Voedsel- en Warenautoriteit",
     "title": "IT Product Owner Digitale Opsporing & Data-innovatie",
     "location": "Nederland",
@@ -187,17 +176,6 @@
     "apply_url": "https://wk.wd3.myworkdayjobs.com/external/job/NLD---Alphen-Aan-Den-Rijn/Director--Product-Intelligence_R0061469"
   },
   {
-    "company": "Helin Data",
-    "title": "Senior Software Engineer (AI & ML)",
-    "location": "Rijswijk,Hybrid",
-    "country": "NL",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-24T13:16:14Z",
-    "apply_url": "https://helin-data.jobs.personio.com/job/2950687"
-  },
-  {
     "company": "Trengo",
     "title": "Junior Data Analyst",
     "location": "Utrecht",
@@ -218,6 +196,17 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-12-23T14:36:36Z",
     "apply_url": "https://jobs.smartrecruiters.com/Primark/744000168760350-tvm-security-analyst?oga=true"
+  },
+  {
+    "company": "Primark",
+    "title": "SOC Engineer",
+    "location": "Dublin, ie",
+    "country": "IE",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-23T14:27:37Z",
+    "apply_url": "https://jobs.smartrecruiters.com/Primark/744000168758279-soc-engineer?oga=true"
   },
   {
     "company": "Primark",
@@ -286,6 +275,39 @@
     "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8487669"
   },
   {
+    "company": "Winthrop Technologies",
+    "title": "Design Engineer",
+    "location": "Dublin, County Dublin, IE",
+    "country": "IE",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-23T09:39:00Z",
+    "apply_url": "https://apply.workable.com/j/7B0F6EE537"
+  },
+  {
+    "company": "Winthrop Technologies",
+    "title": "MV Commissioning Engineer",
+    "location": "Dublin, County Dublin, IE",
+    "country": "IE",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-22T16:50:10Z",
+    "apply_url": "https://apply.workable.com/j/A35B4214B7"
+  },
+  {
+    "company": "Crewit Resourcing Limited",
+    "title": "Geotechnical Engineer",
+    "location": "Ireland",
+    "country": "IE",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-22T15:00:00Z",
+    "apply_url": "https://europa.eu/eures/portal/jv-se/jv-details/SlY6NzBhMTllZjg2YTZkNGMwNmE4NTUzMDQ2MDgxYTA0MzUgMTg?lang=en"
+  },
+  {
     "company": "Sensorfact",
     "title": "Medior Data Engineer",
     "location": "Utrecht Office",
@@ -341,17 +363,6 @@
     "apply_url": "https://bakkenbaeck.teamtailor.com/jobs/8933753-ai-product-manager"
   },
   {
-    "company": "Arista Networks",
-    "title": "Software Engineer Graduate 2026/2027",
-    "location": "Dublin, County Dublin, ie",
-    "country": "IE",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-22T00:00:00Z",
-    "apply_url": "https://jobs.smartrecruiters.com/aristanetworks/744000168502639"
-  },
-  {
     "company": "Ministry Brands",
     "title": "Product Manager - AI",
     "location": "Galway, Ireland",
@@ -374,15 +385,26 @@
     "apply_url": "https://wk.wd3.myworkdayjobs.com/external/job/NLD---Alphen-Aan-Den-Rijn/Director--Product-Platform_R0060056"
   },
   {
-    "company": "Primark",
-    "title": "Product Technologist",
-    "location": "Dublin, ie",
+    "company": "Workday",
+    "title": "Cybersecurity Engineer",
+    "location": "IRL.Dublin.College Square",
     "country": "IE",
     "salary": null,
     "visa_status": "registry_employer",
-    "workplace_type": "onsite",
-    "posted_at": "2026-12-21T18:23:38Z",
-    "apply_url": "https://jobs.smartrecruiters.com/Primark/744000168293119-product-technologist?oga=true"
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-22T00:00:00Z",
+    "apply_url": "https://workday.wd5.myworkdayjobs.com/workday/job/IRLDublinCollege-Square/Cybersecurity-Engineer_JR-0112511"
+  },
+  {
+    "company": "Workday",
+    "title": "Senior Forward Deployed Engineer",
+    "location": "Ireland, Dublin",
+    "country": "IE",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-22T00:00:00Z",
+    "apply_url": "https://workday.wd5.myworkdayjobs.com/workday/job/Ireland-Dublin/Senior-Forward-Deployed-Engineer_JR-0112355"
   },
   {
     "company": "Bizimply",
@@ -482,17 +504,6 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-12-18T00:00:00Z",
     "apply_url": "https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Data-Analyst-Intern_366375"
-  },
-  {
-    "company": "Workday",
-    "title": "Senior Software Engineer -Orchestrate AI Engineering",
-    "location": "Ireland, Dublin",
-    "country": "IE",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-17T00:00:00Z",
-    "apply_url": "https://workday.wd5.myworkdayjobs.com/workday/job/Ireland-Dublin/Senior-Software-Engineer--Orchestrate-AI-Engineering_JR-0112617"
   },
   {
     "company": "Uisce Éireann",
@@ -616,6 +627,17 @@
     "apply_url": "https://jobs.ashbyhq.com/Lemonade/a1542105-fe1f-4303-9ef9-4800079b58bb/application?embed=js"
   },
   {
+    "company": "userpilot",
+    "title": "Mobile SDK Engineer",
+    "location": "Dublin, Dublin, Ireland",
+    "country": "IE",
+    "salary": null,
+    "visa_status": "stated_yes",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-08T00:00:00Z",
+    "apply_url": "https://userpilot.bamboohr.com/careers/137"
+  },
+  {
     "company": "Mitek Systems",
     "title": "Data Collection Associate",
     "location": "Amsterdam",
@@ -625,6 +647,28 @@
     "workplace_type": "onsite",
     "posted_at": "2026-12-07T19:07:00Z",
     "apply_url": "https://jobs.lever.co/miteksystems-2/7aa5b678-dc54-4871-adfe-4052b33b32eb/apply"
+  },
+  {
+    "company": "Arm",
+    "title": "Graduate GPU Hardware Verification Engineer",
+    "location": "Lund, Sweden",
+    "country": "SE",
+    "salary": null,
+    "visa_status": "stated_yes",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-06T00:00:00Z",
+    "apply_url": "https://careers.arm.com/job/lund/graduate-gpu-hardware-verification-engineer/33099/104249342384"
+  },
+  {
+    "company": "Turner & Townsend",
+    "title": "Senior Project Engineer - Energy",
+    "location": "Dublin, Europe, ie",
+    "country": "IE",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-04T09:28:58Z",
+    "apply_url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000165194269-senior-project-engineer-energy-?oga=true"
   },
   {
     "company": "Protex AI",
@@ -770,6 +814,17 @@
     "apply_url": "https://jobs.ashbyhq.com/clickhouse/b2ac526a-4dd3-4a32-83cb-9bfe41189632/application"
   },
   {
+    "company": "Scopely",
+    "title": "Senior Server Engineer - Performance",
+    "location": "Barcelona, Spain",
+    "country": "ES",
+    "salary": null,
+    "visa_status": "stated_yes",
+    "workplace_type": "unknown",
+    "posted_at": "2026-11-13T10:21:28Z",
+    "apply_url": "https://careers.scopely.com/us/en/job/5479247008"
+  },
+  {
     "company": "Goliath",
     "title": "Product Data & Process Owner",
     "location": "Hattem, Gelderland, NL | Guildford, England, GB",
@@ -779,6 +834,28 @@
     "workplace_type": "unknown",
     "posted_at": "2026-11-12T14:22:52Z",
     "apply_url": "https://apply.workable.com/j/D1FE386575"
+  },
+  {
+    "company": "WeTravel",
+    "title": "Senior Product Engineer - Booking Management",
+    "location": "Amsterdam",
+    "country": "NL",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-11-10T15:21:24Z",
+    "apply_url": "https://jobs.ashbyhq.com/wetravel/0cec05be-d01c-41e4-ad37-a0ab6ca21161/application"
+  },
+  {
+    "company": "Scopely",
+    "title": "Senior Engineer, Graphics",
+    "location": "Ireland",
+    "country": "IE",
+    "salary": null,
+    "visa_status": "stated_yes",
+    "workplace_type": "unknown",
+    "posted_at": "2026-11-09T12:13:55Z",
+    "apply_url": "https://careers.scopely.com/us/en/job/5476967008"
   },
   {
     "company": "lemonade",
@@ -837,14 +914,14 @@
   },
   {
     "company": "Arm",
-    "title": "Graduate ML Software Engineer",
+    "title": "Graduate Machine Learning Engineer - Central Technology",
     "location": "Lund, Sweden",
     "country": "SE",
     "salary": null,
     "visa_status": "stated_yes",
     "workplace_type": "unknown",
     "posted_at": "2026-10-28T00:00:00Z",
-    "apply_url": "https://careers.arm.com/job/lund/graduate-ml-software-engineer/33099/102539110752"
+    "apply_url": "https://careers.arm.com/job/lund/graduate-machine-learning-engineer-central-technology/33099/102539121824"
   },
   {
     "company": "Accenture",
@@ -856,17 +933,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-10-28T00:00:00Z",
     "apply_url": "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Amsterdam/Observability-Product-Owner---Adoption-Lead_R00367614"
-  },
-  {
-    "company": "Fortaegis Technologies",
-    "title": "Full Stack Software Engineer",
-    "location": "Amsterdam",
-    "country": "NL",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-10-27T17:29:30Z",
-    "apply_url": "https://fortaegis.teamtailor.com/jobs/8626786-full-stack-software-engineer"
   },
   {
     "company": "Context Labs",
@@ -924,6 +990,17 @@
     "apply_url": "https://jobs.sendcloud.com/jobs/8546313-medior-backend-engineer"
   },
   {
+    "company": "Fortinet",
+    "title": "Consulting Systems Engineer -Automation",
+    "location": "Sophia Antipolis, Alpes-Maritimes, France; LONDON, United Kingdom; Frankfurt, Hessen, Germany; Madrid, Comunidad de Madrid, Spain; Paris, France; Dubai, United Arab Emirates",
+    "country": "FR",
+    "salary": null,
+    "visa_status": "stated_yes",
+    "workplace_type": "unknown",
+    "posted_at": "2026-10-05T00:00:00Z",
+    "apply_url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22165"
+  },
+  {
     "company": "Sendcloud",
     "title": "Senior Backend Engineer",
     "location": "Eindhoven, Netherlands",
@@ -933,6 +1010,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-09-30T09:21:26Z",
     "apply_url": "https://jobs.sendcloud.com/jobs/8477919-senior-backend-engineer"
+  },
+  {
+    "company": "Scopely",
+    "title": "Client Engineer (Unity, Real User Monitoring) - Unannounced Project",
+    "location": "Barcelona, Spain",
+    "country": "ES",
+    "salary": null,
+    "visa_status": "stated_yes",
+    "workplace_type": "unknown",
+    "posted_at": "2026-09-25T03:10:29Z",
+    "apply_url": "https://careers.scopely.com/us/en/job/5426001008"
   },
   {
     "company": "Nebius",
@@ -968,28 +1056,6 @@
     "apply_url": "https://mmc.wd1.myworkdayjobs.com/careers/job/Amsterdam---Strawinskylaan-381/Oliver-Wyman---Data---Analytics-Intern-Analyst----Amsterdam_R_364450-1"
   },
   {
-    "company": "WeTravel",
-    "title": "Senior Software Engineer, Developer Experience (Platform Team)",
-    "location": "Amsterdam",
-    "country": "NL",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-08-18T07:20:54Z",
-    "apply_url": "https://jobs.ashbyhq.com/wetravel/da929e4f-e4ab-411a-bb83-5d7cf45748db/application"
-  },
-  {
-    "company": "Surfly",
-    "title": "Senior Full-Stack Software Engineer - Webfuse",
-    "location": "Amsterdam, Noord-Holland, Netherlands",
-    "country": "NL",
-    "salary": null,
-    "visa_status": "stated_yes",
-    "workplace_type": "unknown",
-    "posted_at": "2026-08-04T13:42:21Z",
-    "apply_url": "https://jobs.surfly.com/o/senior-full-stack-software-engineer-webfuse/c/new"
-  },
-  {
     "company": "Dustin",
     "title": "Software Engineer-Backend",
     "location": "Leiden, Netherlands",
@@ -1001,6 +1067,17 @@
     "apply_url": "https://jobs.dustin.com/jobs/8166585-software-engineer-backend"
   },
   {
+    "company": "Turner & Townsend",
+    "title": "Project Engineer",
+    "location": "Ballydine, ie",
+    "country": "IE",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2026-07-21T08:18:42Z",
+    "apply_url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000138807484-project-engineer-?oga=true"
+  },
+  {
     "company": "BlockTech",
     "title": "Senior Software Engineer | Data Infrastructure | Rust",
     "location": "Amsterdam",
@@ -1010,6 +1087,17 @@
     "workplace_type": "onsite",
     "posted_at": "2026-07-08T07:29:59Z",
     "apply_url": "https://jobs.ashbyhq.com/blocktech/afb56892-8d26-4783-85ab-b1262239bd2c/application"
+  },
+  {
+    "company": "Dustin",
+    "title": "AI Engineer",
+    "location": "Nacka Strand, Sweden; Nijmegen, Netherlands",
+    "country": "SE",
+    "salary": null,
+    "visa_status": "stated_yes",
+    "workplace_type": "unknown",
+    "posted_at": "2026-06-25T13:06:35Z",
+    "apply_url": "https://jobs.dustin.com/jobs/7972609-ai-engineer"
   },
   {
     "company": "C Teleport",
@@ -1089,17 +1177,6 @@
     "apply_url": "https://jobs.smartrecruiters.com/Coolblue/744000051211648-product-owner-warehouse-tilburg?oga=true"
   },
   {
-    "company": "Arista Networks",
-    "title": "Software Engineer Cloud EOS Team (Poland/Romania/Hungary/Greece)",
-    "location": "Remote, ie",
-    "country": "IE",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2025-03-27T00:00:00Z",
-    "apply_url": "https://jobs.smartrecruiters.com/aristanetworks/744000050199285"
-  },
-  {
     "company": "Wallapop",
     "title": "Senior Product Manager",
     "location": "Barcelona",
@@ -1155,15 +1232,15 @@
     "apply_url": "https://careers.ey.com/ey/job/Dublin-2-FS-Technology-Consulting-AI-and-Data-Forward-Deployed-AI-Engineer-Manager-Dublin/1414309133/"
   },
   {
-    "company": "EY Global Services",
-    "title": "FS Technology Consulting - Modern Engineering - Software Engineer - Senior Consultant - Dublin",
-    "location": "Dublin 2, IE",
-    "country": "IE",
+    "company": "Riverflex",
+    "title": "Forward Deployed Engineer",
+    "location": "Amsterdam, Noord-Holland, Netherlands",
+    "country": "NL",
     "salary": null,
     "visa_status": "stated_yes",
     "workplace_type": "unknown",
     "posted_at": null,
-    "apply_url": "https://careers.ey.com/ey/job/Dublin-2-FS-Technology-Consulting-Modern-Engineering-Software-Engineer-Senior-Consultant-Dublin/1443665033/"
+    "apply_url": "https://riverflex.recruitee.com/o/forward-deployed-engineer/c/new"
   },
   {
     "company": "Creative Clicks B.V.",
@@ -1243,6 +1320,17 @@
     "apply_url": "https://lleverage.recruitee.com/o/founding-product-growth-engineer/c/new"
   },
   {
+    "company": "NEM Energy",
+    "title": "Commissioning Engineer",
+    "location": "Zoeterwoude, Zuid-Holland, Netherlands",
+    "country": "NL",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://nemenergy.recruitee.com/o/commissioning-engineer/c/new"
+  },
+  {
     "company": "NXP Semiconductors",
     "title": "Senior Business Data & AI Analyst",
     "location": "Eindhoven",
@@ -1277,14 +1365,14 @@
   },
   {
     "company": "Optics11",
-    "title": "Senior Integration Software Engineer",
+    "title": "Senior Mechanical Engineer",
     "location": "Amsterdam, Noord-Holland, Netherlands",
     "country": "NL",
     "salary": null,
     "visa_status": "registry_employer",
     "workplace_type": "unknown",
     "posted_at": null,
-    "apply_url": "https://optics11.recruitee.com/o/senior-integration-software-engineer-1/c/new"
+    "apply_url": "https://optics11.recruitee.com/o/senior-mechanical-engineer-2/c/new"
   },
   {
     "company": "Optics11",
@@ -1307,6 +1395,17 @@
     "workplace_type": "unknown",
     "posted_at": null,
     "apply_url": "https://careers.ornua.com/job/Dublin-Data-Analyst-D02-H638/1380722857/"
+  },
+  {
+    "company": "Rocsys",
+    "title": "Mechanical Engineer",
+    "location": "Rijswijk, Zuid-Holland, Netherlands",
+    "country": "NL",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://rocsys.recruitee.com/o/mechanical-engineer-5/c/new"
   },
   {
     "company": "Vitestro",
