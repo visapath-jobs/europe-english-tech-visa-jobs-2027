@@ -1,16 +1,5 @@
 [
   {
-    "company": "BridgeFund",
-    "title": "Data Scientist",
-    "location": "Amsterdam, Noord-Holland, Nederland",
-    "country": "NL",
-    "salary": "EUR 5,085–5,743",
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-28T14:57:25Z",
-    "apply_url": "https://bridgefund.recruitee.com/o/data-scientist-3/c/new"
-  },
-  {
     "company": "Athora Netherlands",
     "title": "Valuations & Data Analyst",
     "location": "Amsterdam, Noord-Holland, Nederland",
@@ -1034,17 +1023,6 @@
     "apply_url": "https://schubergphilis.com/careers/7643211003?greenhouse=1&gh_jid=7643211003"
   },
   {
-    "company": "Polarsteps",
-    "title": "Growth Data Scientist",
-    "location": "Amsterdam",
-    "country": "NL",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-04-03T10:56:09Z",
-    "apply_url": "https://jobs.ashbyhq.com/polarsteps/b31dfe4d-d4f1-45fa-8c86-61697142ffe9/application"
-  },
-  {
     "company": "Fledge",
     "title": "Staff BackEnd Engineer - Series A - HR Tech",
     "location": "Barcelona, ESP",
@@ -1200,6 +1178,17 @@
   },
   {
     "company": "Fastned",
+    "title": "Interim Business Analyst (Business Case & Financial Modelling)",
+    "location": "Amsterdam, Noord-Holland, Netherlands",
+    "country": "NL",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://fastned.recruitee.com/o/interim-business-analyst-business-case-financial-modelling/c/new"
+  },
+  {
+    "company": "Fastned",
     "title": "Product Manager - Charging",
     "location": "Amsterdam, Noord-Holland, Netherlands",
     "country": "NL",
@@ -1219,17 +1208,6 @@
     "workplace_type": "unknown",
     "posted_at": null,
     "apply_url": "https://fastned.recruitee.com/o/product-manager-payments-3/c/new"
-  },
-  {
-    "company": "Fastned",
-    "title": "Senior Backend Engineer - Operator Team",
-    "location": "Amsterdam, Noord-Holland, Netherlands",
-    "country": "NL",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": null,
-    "apply_url": "https://fastned.recruitee.com/o/senior-backend-engineer-operator-team/c/new"
   },
   {
     "company": "Interrail B.V.",
