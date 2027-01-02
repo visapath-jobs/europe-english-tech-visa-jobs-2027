@@ -187,17 +187,6 @@
     "apply_url": "https://jobs.ashbyhq.com/prosus/7a7a475a-f9ed-48e2-a69a-8affb58da09f/application"
   },
   {
-    "company": "Nederlandse Voedsel- en Warenautoriteit",
-    "title": "IT Product Owner Digitale Opsporing & Data-innovatie",
-    "location": "Nederland",
-    "country": "NL",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-29T00:32:43Z",
-    "apply_url": "https://www.adzuna.nl/land/ad/6023998899?se=3O9Xj6UD8hGI87DNy_gAyQ&utm_medium=api&utm_source=fdc573a8&v=2160B286535451CD5FC088A64181279F03B265C6"
-  },
-  {
     "company": "Wolters Kluwer",
     "title": "Director, Product Intelligence",
     "location": "NLD - Alphen Aan Den Rijn | DEU - Huerth | BEL - Mechelen | POL - Gdansk | ITA - Milan, Via Bisceglie",
@@ -218,6 +207,17 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-12-24T11:33:34Z",
     "apply_url": "https://jobs.ashbyhq.com/careerstrengo/c04390b8-7f4c-407d-9921-aab935d83b49/application"
+  },
+  {
+    "company": "Sendcloud",
+    "title": "Technical FP&A Analyst",
+    "location": "Eindhoven, Netherlands",
+    "country": "NL",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-24T11:19:26Z",
+    "apply_url": "https://jobs.sendcloud.com/jobs/8944404-technical-fp-a-analyst"
   },
   {
     "company": "Primark",
@@ -306,17 +306,6 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-12-22T14:10:22Z",
     "apply_url": "https://jobs.ashbyhq.com/sensorfact/cac6fa83-153d-4c94-b778-57837cdeb117/application"
-  },
-  {
-    "company": "FUTURE DIRECT PROFESSIONAL SERVICES LIMITED",
-    "title": "Waste Operations Data Analyst",
-    "location": "Ireland",
-    "country": "IE",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-22T11:30:00Z",
-    "apply_url": "https://europa.eu/eures/portal/jv-se/jv-details/SlY6NDNkMmFiNzdkNzAzNGUyZGI1MzkxMzQ3MzRkMGQ5NjIgMTg?lang=en"
   },
   {
     "company": "MongoDB",
@@ -449,17 +438,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-21T00:00:00Z",
     "apply_url": "https://careers.verisure.com/global/en/job/r2026120502"
-  },
-  {
-    "company": "HARUHAVEN LIMITED",
-    "title": "Data & Business Analyst",
-    "location": "Ireland",
-    "country": "IE",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-18T15:30:01Z",
-    "apply_url": "https://europa.eu/eures/portal/jv-se/jv-details/SlY6ZDA5NTUxZjA5YjVhNDhjZGIxNTNjOTQ2YzM1MTA3MGIgMTg?lang=en"
   },
   {
     "company": "MongoDB",
@@ -1175,6 +1153,17 @@
     "workplace_type": "unknown",
     "posted_at": null,
     "apply_url": "https://creativeclicks.recruitee.com/o/ai-product-owner/c/new"
+  },
+  {
+    "company": "Devleaps",
+    "title": "Senior Data Consultant",
+    "location": "Hoofddorp , Noord-Holland, Netherlands",
+    "country": "NL",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://devleaps.recruitee.com/o/senior-data-consultant/c/new"
   },
   {
     "company": "Fastned",
